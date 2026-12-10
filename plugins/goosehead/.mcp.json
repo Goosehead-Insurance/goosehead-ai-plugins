@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "goosehead": {
+      "type": "http",
+      "url": "https://mcp.goosehead.com/mcp"
+    }
+  }
+}
