@@ -1,0 +1,1 @@
+# goosehead-ai-plugins
