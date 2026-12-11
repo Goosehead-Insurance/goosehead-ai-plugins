@@ -3,7 +3,14 @@
   "mcpServers": {
     "goosehead": {
       "type": "streamable-http",
-      "url": "https://mcp.goosehead.com/mcp"
+      "url": "https://mcp.goosehead.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
     }
   }
 }
